@@ -3,7 +3,7 @@
 This branch included the Wizfi310 shield board.
 Complete test with NUCLEO_F429ZI board.
 
-For SD setting
+For SD setting<br />
 mbed-cloud-client-example/storage-selector/sd-driver/config/mbed_lib.json
 
 <code>       "NUCLEO_F429ZI": {</code><br />
