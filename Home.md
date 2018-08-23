@@ -1,7 +1,7 @@
 > Welcome to the mbed-cloud-client-example wiki!
 
 When you use Wizfi310 shield board with then, have to be set as shown below
-![My Unicorn](https://github.com/unicorn.png)
+![Target board](https://github.com/DanielDmlee/mbed-cloud-client-example/blob/Add_Wizfi310/Nucleo_Wifi310_SDcard.jpg)
 
 Json open for SD setting<br />
  mbed-cloud-client-example/storage-selector/sd-driver/config/mbed_lib.json
