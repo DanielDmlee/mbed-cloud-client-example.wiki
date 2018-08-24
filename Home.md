@@ -1,6 +1,6 @@
 > Welcome to the mbed-cloud-client-example wiki!
 
-When you use Wizfi310 shield board with then, have to be set as shown below
+When use Wizfi310 shield with Nucleo board with then, have to be set as shown below<br />
 ![Target board](https://github.com/DanielDmlee/mbed-cloud-client-example/blob/Add_Wizfi310/Nucleo_Wifi310_SDcard.jpg)
 ![SD card stting](https://github.com/DanielDmlee/mbed-cloud-client-example/blob/Add_Wizfi310/SD_Card_Configure2.jpg)
 <br />
