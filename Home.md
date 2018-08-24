@@ -2,7 +2,9 @@
 
 When you use Wizfi310 shield board with then, have to be set as shown below
 ![Target board](https://github.com/DanielDmlee/mbed-cloud-client-example/blob/Add_Wizfi310/Nucleo_Wifi310_SDcard.jpg)
-
+![SD card stting](https://github.com/DanielDmlee/mbed-cloud-client-example/blob/Add_Wizfi310/SD_Card_Configure.jpg)
+<br />
+mbed-cloud-client-example/<br />
 Json open for SD setting<br />
  mbed-cloud-client-example/storage-selector/sd-driver/config/mbed_lib.json
 
